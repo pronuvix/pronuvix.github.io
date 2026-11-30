@@ -5,7 +5,7 @@ Baseline 28 November 2026: main fcbd81bea3aa8e8be21b15224fdb58cd5845232b; govern
 | Priority | Owner | Next work / evidence required |
 | --- | --- | --- |
 | P1 | Design and experience | Audit logo quality, homepage hero, mobile/desktop hierarchy and navigation in PT-PT, EN, FR, ES. |
-| P1 | Content and quality | PR #2 (f380661): four localized platform-status pages prepared; public release channels remain unconfirmed, no installer/store links invented. CI and review pending; verify actual app release evidence before adding links. Next: help/privacy and import/migration. |
+| P1 | Content and quality | PR #2 (f380661): four localized platform-status pages prepared; public release channels remain unconfirmed, no installer/store links invented. CI passed (46342668726, 46342662217); review pending; verify actual app release evidence before adding links. Next: FAQ and help/privacy. PR #3 (2480002) adds four localized guides for safe statement import and device migration, including recovery verification; CI/review pending. |
 | P2 | Design and experience | Product tour, illustrative or authorized real screenshots, direct device sync and backup visuals. |
 | P2 | Design and experience | Prepare social profile/cover assets using the verified official Zelunvo symbol and approved brand; coordinate footer placement. |
 | P2 | Content and quality | Verify Facebook and Instagram official profile URLs and prepare social links and structured metadata with Design; no unverified permanent URL or publication. |
