@@ -23,3 +23,47 @@
 
 /* Illustrative financial preview: inherit the active theme and prevent intrinsic grid overflow. */
 .showcase>div,.finance-preview{min-width:0}.finance-preview .trend-preview path[fill="#1265d8"]{fill:var(--accent)}.finance-preview .trend-preview path[stroke="#1265d8"]{stroke:var(--accent)}
+
+/* Keep the hero in the main landmark without constraining its full-width background. */
+.product-home .homepage {
+    max-width: none;
+    padding: 0;
+}
+
+.product-home .homepage-content {
+    max-width: 1120px;
+    margin-inline: auto;
+    padding: 1.5rem;
+}
+
+.product-home .skip-link {
+    top: .5rem;
+}
+
+.product-home #main-content {
+    scroll-margin-top: .75rem;
+}
+
+.product-home :is(a, summary, h1):focus-visible {
+    outline: 3px solid #102f56;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #fff;
+}
+
+.product-home .mobile-nav:not([open]) > div {
+    display: none;
+}
+
+.product-home .mobile-nav summary::after {
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    margin-inline-end: .25rem;
+    border: solid var(--accent);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.product-home .mobile-nav[open] summary::after {
+    transform: rotate(225deg);
+}
