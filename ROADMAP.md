@@ -4,7 +4,7 @@ Baseline 28 November 2026: main fcbd81bea3aa8e8be21b15224fdb58cd5845232b; govern
 
 | Priority | Owner | Next work / evidence required |
 | --- | --- | --- |
-| P1 | Design and experience | Implement a bounded homepage/hero and responsive improvement in PT-PT, EN, FR, ES on a temporary branch; validate and prepare a reviewable PR. Logo quality and visual evidence remain pending. |
+| P1 | Design and experience | Homepage/hero responsive increment integrated via PR #7; see 2026-12-01 checkpoint. Remaining: official social assets and independent visual acceptance. |
 | P1 | Content and quality | PR #2 (52e9b6a): consolidated platform availability, localized support EN/PT-PT/FR/ES with language-correct help/privacy links and preserved legacy support route; CI passed 46384855180/46384845832. PR #3 (24f55b9): consolidated onboarding, safe import and recovery without removing safeguards; CI passed 46384919278/46384911370. Review revised diffs and remaining FAQ/SEO; no public distribution links without evidence. |
 | P2 | Design and experience | Product tour, illustrative or authorized real screenshots, direct device sync and backup visuals. |
 | P2 | Design and experience | Prepare social profile/cover assets using the verified official Zelunvo symbol and approved brand; coordinate footer placement. |
@@ -40,3 +40,7 @@ Owner: Contents and quality. Base main fcbd81b; PR #6 / 14804e37175d35082573f497
 ## Design checkpoint — 2026-11-30 11:14 UTC
 
 Owner: Design and experience. Base main fcbd81bea3aa8e8be21b15224fdb58cd5845232b; PR #7 / 6ebd63ff1ac91e196ea1f104ed1ed42d9c66b20f on feature/site-hero-responsive. Four localized homepages and shared site.css: wider headline measure, wrapping action group, mobile stacked actions and safe device-label wrapping. Static assertions confirmed each HTML change is reversible to the original (copy and links unchanged); PRs #2–#6 file lists had no overlap at inspection. Actions observation: [{"id":46407413326,"status":"in_progress","conclusion":null},{"id":46407377653,"status":"in_progress","conclusion":null}]. Browser and manual visual acceptance pending. Next: verify CI, review screenshots, reduce repeated benefit sections, prepare official social assets and coordinate verified footer links with Contents. No merge or deployment; production status not independently verified.
+
+## Design integration checkpoint — 2026-12-01 07:16 UTC
+
+Owner: Design and experience. Source PR #7 head `54e4ca201befa2e47f6b8819b2bf2162361a0bcb`; GitHub confirms merged into main at `40daed61fcdfb982e517b4116738d40a0ec65b10`. Four localized homepages and shared CSS responsive work integrated. Site validation runs 46570262134 and 46564390762 and Pages build and deployment run 46564389332 all report completed/success for that main SHA. This is Actions evidence, not an independent public-site or manual visual inspection. Governance PR #1 remains open. Next: verify official social asset provenance and coordinate footer URLs with Contents; independently review responsive/dark-mode presentation. Contents retains final integration ownership. No merge or deployment initiated by Design in this checkpoint.
