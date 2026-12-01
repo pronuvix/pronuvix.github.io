@@ -117,3 +117,11 @@
 - Local checks: `{"git-diff": 0, "site-browser": 0, "site-static": 0}`
 - Changed files: index.html
 - Await independent review and grouped remote validation when authorized.
+
+
+## Independent homepage follow-up — 2026-12-01
+
+- Reconcile PR #8 with current main, retaining the combined secondary-page coverage and FAQ/SEO improvements.
+- Add corporate homepage title, description and canonical URL. Preserve existing links and product claims; do not adopt the proposed logo.
+- Extend the existing Playwright runner with 12 Pronuvix configurations (320/768/1440 px, light/dark, normal/forced colors), real screenshots, overflow, primary action size and destination, keyboard order and focus outline. Existing Zelunvo checks unchanged.
+- Static code review only; remote CI and visual acceptance pending. Screenshots are CI artifacts, not evidence until the run completes.

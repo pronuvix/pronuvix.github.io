@@ -67,3 +67,6 @@
 .product-home .mobile-nav[open] summary::after {
     transform: rotate(225deg);
 }
+
+/* Accessible focus on localized help pages; retain existing homepage focus treatment. */
+body:has(.section-nav) main a:focus-visible,body:has(.section-nav) main summary:focus-visible{outline-color:var(--ink)}
