@@ -57,3 +57,15 @@
 - Local checks: `{"git-diff": 0, "site-browser": 0, "site-static": 0}`
 - Changed files: index.html
 - Await independent review and grouped remote validation when authorized.
+
+
+## Local batch site-design — 2026-12-01T16:06:58+00:00
+
+- Source revision: `f4e6f24ed7da806209c11cb3f71167d35af8cfaf`
+- Integration base: `40daed61fcdfb982e517b4116738d40a0ec65b10`
+- Coordination revision: `98d4f5314e3d5a3765a2ea24adde42335acb8c9d`
+- Queued task: `pronuvix-hierarquia-home`
+- SHA-256 of functional diff: `3fdcc59edffd2d9ee4995fb0201648db0aee223078d19389e9aae4a05e502ca9`
+- Local checks: `{"git-diff": 0, "site-browser": 0, "site-static": 0}`
+- Changed files: index.html
+- Await independent review and grouped remote validation when authorized.

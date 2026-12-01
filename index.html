@@ -10,7 +10,7 @@
       --navy: #14284a;
       --muted: #465974;
       --line: #d3deec;
-      --teal: #007d73;
+      --deep-teal: #134a4b;
       --mint: #69ddc5;
       --gutter: clamp(1rem, 4vw, 2.5rem);
     }
@@ -32,45 +32,47 @@
     header {
       display: grid;
       gap: .25rem;
-      padding-block: clamp(1.25rem, 3vw, 2.5rem);
+      padding-block: clamp(1.25rem, 3vw, 2rem);
     }
 
-    h1 { margin: 0; font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.1; letter-spacing: -.045em; }
+    h1 { margin: 0; font-size: 1.75rem; line-height: 1.1; letter-spacing: -.045em; }
     header p { margin: 0; color: var(--muted); font-size: .9375rem; }
 
     .product-hero {
-      border: 1px solid var(--line);
-      border-radius: clamp(1rem, 3vw, 1.75rem);
-      background: linear-gradient(140deg, #fff 40%, #e8f8f4);
+      --hero-radius: clamp(1rem, 3vw, 1.75rem);
+      border: 1px solid transparent;
+      border-radius: var(--hero-radius);
+      background: var(--navy) linear-gradient(125deg, var(--navy) 45%, var(--deep-teal));
+      color: var(--paper);
     }
 
     .product-copy {
       min-inline-size: 0;
-      padding: clamp(1.25rem, 5vw, 4rem);
+      padding: clamp(1.375rem, 5vw, 4rem);
       overflow-wrap: anywhere;
     }
 
     .product-name {
       display: flex;
       align-items: center;
-      gap: .75rem;
-      margin: 0 0 clamp(.625rem, 2vw, 1rem);
-      color: var(--teal);
+      gap: .625rem;
+      margin: 0 0 clamp(.75rem, 2vw, 1.25rem);
+      color: var(--mint);
       font-weight: 700;
     }
 
     .product-name::before {
       content: "";
       flex: none;
-      inline-size: 1.25rem;
+      inline-size: 1rem;
       border-block-start: 2px solid currentColor;
     }
 
     h2 {
       margin: 0;
-      max-inline-size: 19ch;
-      font-size: clamp(2rem, 1.35rem + 3.1vw, 4.375rem);
-      line-height: 1.07;
+      max-inline-size: 20ch;
+      font-size: clamp(2rem, 1.5rem + 2.5vw, 4rem);
+      line-height: 1.1;
       letter-spacing: -.045em;
       text-wrap: balance;
     }
@@ -90,12 +92,12 @@
       gap: .9rem;
       max-inline-size: 100%;
       min-height: 48px;
-      margin-block-start: clamp(1.5rem, 4vw, 2.5rem);
+      margin-block-start: clamp(1.5rem, 4vw, 2.25rem);
       padding: .75rem 1.125rem;
       border: 1px solid transparent;
       border-radius: .65rem;
-      background: var(--navy);
-      color: #fff;
+      background: var(--mint);
+      color: var(--navy);
       font-weight: 700;
       text-decoration: none;
     }
@@ -110,8 +112,8 @@
       transform: rotate(45deg);
     }
 
-    .primary-action:hover { background: #203d68; }
-    .primary-action:focus-visible { outline-color: var(--navy); }
+    .primary-action:hover { background: #a0efde; }
+    .primary-action:focus-visible { outline-color: var(--paper); }
 
     .hero-art { display: none; }
 
@@ -135,44 +137,50 @@
       header {
         display: flex;
         align-items: center;
-        justify-content: space-between;
         flex-wrap: wrap;
         gap: .5rem 1rem;
       }
+
+      header p {
+        border-inline-start: 1px solid var(--line);
+        padding-inline-start: 1rem;
+      }
     }
 
-    @media (min-width: 60rem) and (forced-colors: none) {
+    @media (min-width: 48rem) and (forced-colors: none) {
       .product-hero {
         display: grid;
-        grid-template-columns: minmax(0, 5fr) minmax(0, 3fr);
-        align-items: center;
+        grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
       }
 
       .hero-art {
         position: relative;
         display: block;
-        align-self: stretch;
         overflow: hidden;
-        margin: .625rem .625rem .625rem 0;
-        border-radius: 1.125rem;
-        background:
-          linear-gradient(#69ddc51c 1px, transparent 1px) center / 2rem 2rem,
-          linear-gradient(90deg, #69ddc51c 1px, transparent 1px) center / 2rem 2rem,
-          linear-gradient(145deg, var(--navy) 30%, #153e4c);
+        border-start-end-radius: calc(var(--hero-radius) - 1px);
+        border-end-end-radius: calc(var(--hero-radius) - 1px);
+      }
+
+      .hero-art::before, .hero-art::after {
+        content: "";
+        position: absolute;
+        inset: 0;
       }
 
       .hero-art::before {
-        content: "";
-        position: absolute;
-        inset: 14% 0 0 10%;
-        background: linear-gradient(135deg, var(--mint) 20%, var(--teal) 85%);
-        clip-path: polygon(0 100%, 62% 24%, 79% 24%, 100% 0, 100% 30%, 78% 55%, 61% 55%, 25% 100%);
+        background: linear-gradient(145deg, var(--mint), #248779 80%);
+        clip-path: polygon(0 100%, 78% 0, 100% 0, 100% 23%, 40% 100%);
+      }
+
+      .hero-art::after {
+        background: linear-gradient(145deg, transparent, var(--mint));
+        clip-path: polygon(53% 100%, 100% 40%, 100% 47%, 59% 100%);
       }
     }
 
     @media (forced-colors: active) {
-      .product-hero { border: 1px solid CanvasText; }
-      .primary-action { border-color: ButtonText; }
+      .product-hero { border-color: CanvasText; }
+      .primary-action { border-color: LinkText; }
       a:focus-visible, .primary-action:focus-visible { outline-color: Highlight; }
     }
   </style>
@@ -183,10 +191,10 @@
     <p>Software and digital products</p>
   </header>
   <main>
-    <section class="product-hero">
+    <section class="product-hero" aria-labelledby="product-heading">
       <div class="product-copy">
         <p class="product-name">Zelunvo</p>
-        <h2>Personal and family finance, designed for offline-first use.</h2>
+        <h2 id="product-heading">Personal and family finance, designed for offline-first use.</h2>
         <a class="primary-action" href="/zelunvo/">Discover Zelunvo</a>
       </div>
       <div class="hero-art" aria-hidden="true"></div>
