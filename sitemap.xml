@@ -12,38 +12,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/"/>
   </url>
   <url>
-    <loc>https://pronuvix.github.io/zelunvo/support/en/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-  </url>
-  <url>
-    <loc>https://pronuvix.github.io/zelunvo/support/pt/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-  </url>
-  <url>
-    <loc>https://pronuvix.github.io/zelunvo/support/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-  </url>
-  <url>
-    <loc>https://pronuvix.github.io/zelunvo/support/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
-  </url>
-  <url>
     <loc>https://pronuvix.github.io/zelunvo/privacy/en/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/privacy/en/"/>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/privacy/pt/"/>
@@ -354,5 +322,37 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/learn/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/learn/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/learn/en/"/>
+  </url>
+  <url>
+    <loc>https://pronuvix.github.io/zelunvo/support/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
+  </url>
+  <url>
+    <loc>https://pronuvix.github.io/zelunvo/support/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
+  </url>
+  <url>
+    <loc>https://pronuvix.github.io/zelunvo/support/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
+  </url>
+  <url>
+    <loc>https://pronuvix.github.io/zelunvo/support/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pronuvix.github.io/zelunvo/support/en/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://pronuvix.github.io/zelunvo/support/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pronuvix.github.io/zelunvo/support/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pronuvix.github.io/zelunvo/support/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pronuvix.github.io/zelunvo/support/en/"/>
   </url>
 </urlset>

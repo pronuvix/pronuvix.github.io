@@ -1,7 +1,9 @@
 name: Site validation
 on:
   push:
+    branches: [main]
   pull_request:
+    branches: [main]
   workflow_dispatch:
 concurrency:
   group: site-validation-${{ github.ref }}
