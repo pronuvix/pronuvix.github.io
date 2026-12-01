@@ -40,25 +40,39 @@
     header p { margin: 0; color: var(--muted); }
 
     .product-hero {
-      position: relative;
       border-radius: clamp(1rem, 3vw, 2rem);
       background: linear-gradient(130deg, var(--navy) 45%, #153e4c);
       color: var(--paper);
     }
 
-    .product-copy { padding: clamp(1.5rem, 6vw, 5rem); }
+    .product-copy {
+      padding: clamp(1.5rem, 5vw, 4.5rem);
+      overflow-wrap: anywhere;
+    }
+
+    .product-name {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      margin: 0 0 .85rem;
+      color: var(--mint);
+      font-weight: 700;
+    }
+
+    .product-name::before {
+      content: "";
+      flex: none;
+      inline-size: 1rem;
+      border-block-start: 2px solid currentColor;
+    }
 
     h2 {
       margin: 0;
-      font-size: clamp(2.75rem, 9vw, 6rem);
-      line-height: 1;
-      letter-spacing: -.055em;
-    }
-
-    .product-copy p {
-      max-width: 30ch;
-      margin: 1rem 0 clamp(1.5rem, 3vw, 2rem);
-      font-size: clamp(1.125rem, 2.4vw, 1.375rem);
+      max-inline-size: 18ch;
+      font-size: clamp(2rem, 1.25rem + 3vw, 4.25rem);
+      line-height: 1.08;
+      letter-spacing: -.045em;
+      text-wrap: balance;
     }
 
     a {
@@ -74,6 +88,8 @@
     .primary-action {
       justify-content: space-between;
       gap: .9rem;
+      max-inline-size: 100%;
+      margin-block-start: clamp(1.5rem, 3vw, 2.25rem);
       padding: .65rem 1rem;
       border: 1px solid currentColor;
       border-radius: .65rem;
@@ -110,23 +126,29 @@
     @media (min-width: 44rem) {
       .product-hero {
         display: grid;
-        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
       }
 
       .product-hero::after {
         content: "";
-        border-start-end-radius: inherit;
-        border-end-end-radius: inherit;
+        align-self: center;
+        justify-self: stretch;
+        aspect-ratio: 1;
+        margin-inline-end: clamp(1.5rem, 5vw, 4rem);
+        border: 1px solid #69ddc540;
+        border-radius: 20%;
         background:
-          repeating-linear-gradient(135deg, transparent 0 2.6rem, #69ddc533 2.6rem calc(2.6rem + 1px), transparent calc(2.6rem + 1px) 3.5rem),
-          linear-gradient(135deg, transparent 30%, #007d735c 30% 55%, transparent 55%);
-        mask-image: linear-gradient(to right, transparent, #000 65%);
-        pointer-events: none;
+          linear-gradient(135deg, transparent 36%, #69ddc540 36% 47%, transparent 47% 54%, #69ddc58c 54% 65%, transparent 65%),
+          linear-gradient(160deg, #007d7366, transparent);
       }
     }
 
     @media (forced-colors: active) {
-      .product-hero { border: 1px solid CanvasText; }
+      .product-hero {
+        grid-template-columns: minmax(0, 1fr);
+        border: 1px solid CanvasText;
+      }
+      .product-hero::after { display: none; }
       .primary-action:focus-visible { outline-color: Highlight; }
     }
   </style>
@@ -139,8 +161,8 @@
   <main>
     <section class="product-hero">
       <div class="product-copy">
-        <h2>Zelunvo</h2>
-        <p>Personal and family finance, designed for offline-first use.</p>
+        <p class="product-name">Zelunvo</p>
+        <h2>Personal and family finance, designed for offline-first use.</h2>
         <a class="primary-action" href="/zelunvo/">Discover Zelunvo</a>
       </div>
     </section>
