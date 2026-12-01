@@ -29,24 +29,23 @@
     }
 
     header {
-      display: flex;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: .25rem 1.25rem;
+      display: grid;
+      gap: .35rem;
       padding-block: clamp(1.5rem, 4vw, 3.5rem) clamp(1.25rem, 3vw, 2rem);
     }
 
-    h1 { margin: 0; font-size: 1.5rem; line-height: 1.15; letter-spacing: -.035em; }
-    header p { margin: 0; color: var(--muted); }
+    h1 { margin: 0; font-size: 1.75rem; line-height: 1.1; letter-spacing: -.045em; }
+    header p { margin: 0; color: var(--muted); font-size: .9375rem; }
 
     .product-hero {
+      padding: clamp(1.375rem, 5.5vw, 4.5rem);
       border-radius: clamp(1rem, 3vw, 2rem);
-      background: linear-gradient(130deg, var(--navy) 45%, #153e4c);
+      background: radial-gradient(ellipse at top right, #185657, transparent 72%), var(--navy);
       color: var(--paper);
     }
 
     .product-copy {
-      padding: clamp(1.5rem, 5vw, 4.5rem);
+      min-inline-size: 0;
       overflow-wrap: anywhere;
     }
 
@@ -54,7 +53,7 @@
       display: flex;
       align-items: center;
       gap: .65rem;
-      margin: 0 0 .85rem;
+      margin: 0 0 .75rem;
       color: var(--mint);
       font-weight: 700;
     }
@@ -68,9 +67,9 @@
 
     h2 {
       margin: 0;
-      max-inline-size: 18ch;
-      font-size: clamp(2rem, 1.25rem + 3vw, 4.25rem);
-      line-height: 1.08;
+      max-inline-size: 20ch;
+      font-size: clamp(2rem, 1.3rem + 3.2vw, 4.5rem);
+      line-height: 1.07;
       letter-spacing: -.045em;
       text-wrap: balance;
     }
@@ -89,7 +88,8 @@
       justify-content: space-between;
       gap: .9rem;
       max-inline-size: 100%;
-      margin-block-start: clamp(1.5rem, 3vw, 2.25rem);
+      min-height: 48px;
+      margin-block-start: clamp(1.5rem, 4vw, 2.5rem);
       padding: .65rem 1rem;
       border: 1px solid currentColor;
       border-radius: .65rem;
@@ -123,33 +123,51 @@
     footer { padding-block: 1rem 1.5rem; color: var(--muted); font-size: .875rem; }
     footer small { display: block; padding-block-start: 1rem; border-block-start: 1px solid var(--line); font-size: inherit; }
 
-    @media (min-width: 44rem) {
+    @media (max-width: 30rem) {
+      .primary-action { inline-size: 100%; }
+    }
+
+    @media (min-width: 32rem) {
+      header {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: .5rem 1rem;
+      }
+
+      header p {
+        padding-inline-start: 1rem;
+        border-inline-start: 1px solid var(--line);
+      }
+    }
+
+    @media (min-width: 60rem) and (forced-colors: none) {
       .product-hero {
         display: grid;
-        grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
+        grid-template-columns: minmax(0, 5fr) minmax(0, 2fr);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 4.5rem);
       }
 
       .product-hero::after {
         content: "";
-        align-self: center;
-        justify-self: stretch;
+        justify-self: end;
+        inline-size: min(100%, 17rem);
         aspect-ratio: 1;
-        margin-inline-end: clamp(1.5rem, 5vw, 4rem);
         border: 1px solid #69ddc540;
-        border-radius: 20%;
+        border-radius: 1.25rem;
         background:
-          linear-gradient(135deg, transparent 36%, #69ddc540 36% 47%, transparent 47% 54%, #69ddc58c 54% 65%, transparent 65%),
-          linear-gradient(160deg, #007d7366, transparent);
+          linear-gradient(135deg, transparent 35%, #69ddc563 35% 44%, transparent 44% 51%, #69ddc5b3 51% 60%, transparent 60%) center / 65% 65% no-repeat,
+          linear-gradient(#69ddc51a 1px, transparent 1px) center / 2rem 2rem,
+          linear-gradient(90deg, #69ddc51a 1px, transparent 1px) center / 2rem 2rem,
+          linear-gradient(160deg, #69ddc51f, transparent);
       }
     }
 
     @media (forced-colors: active) {
-      .product-hero {
-        grid-template-columns: minmax(0, 1fr);
-        border: 1px solid CanvasText;
-      }
-      .product-hero::after { display: none; }
-      .primary-action:focus-visible { outline-color: Highlight; }
+      .product-hero { border: 1px solid CanvasText; }
+      .primary-action { border-color: ButtonText; }
+      a:focus-visible, .primary-action:focus-visible { outline-color: Highlight; }
     }
   </style>
 </head>
