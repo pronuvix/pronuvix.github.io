@@ -9,3 +9,15 @@
 - Testes locais: `{"git-diff": 0, "site-browser": 0, "site-keyboard-review": 0, "site-static": 0}`
 - Alterações: assets/brand/pronuvix-logo-proposal.svg, index.html, zelunvo/assets/homepage-nav.js, zelunvo/assets/site.css, zelunvo/es/index.html, zelunvo/fr/index.html, zelunvo/index.html, zelunvo/pt/index.html
 - Aguardar revisão independente e validação remota agrupada quando autorizada.
+
+
+## Lote local site-design — 2026-12-01T10:16:27+00:00
+
+- Revisão de origem: `40daed61fcdfb982e517b4116738d40a0ec65b10`
+- Base de integração: `40daed61fcdfb982e517b4116738d40a0ec65b10`
+- Coordenação: `051f651ba054ca8d8a829234f6df61174972ca23`
+- Tarefa da fila: `pronuvix-hierarquia-home`
+- SHA-256 do diff funcional: `967eaf5f8c111ed500b39162ba15a4cb9daa6158ab68eb048fe8d54d77cdd617`
+- Testes locais: `{"git-diff": 0, "site-browser": 0, "site-static": 0}`
+- Alterações: index.html
+- Aguardar revisão independente e validação remota agrupada quando autorizada.
