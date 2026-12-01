@@ -22,3 +22,9 @@
 - Testes locais: `{"git-diff": 0, "site-browser": 0, "site-static": 0}`
 - Alterações: sitemap.xml, zelunvo/faq/_tests/check_help_links.py, zelunvo/faq/en/index.html, zelunvo/faq/es/index.html, zelunvo/faq/fr/index.html, zelunvo/faq/pt/index.html, zelunvo/support/en/index.html, zelunvo/support/es/index.html, zelunvo/support/fr/index.html, zelunvo/support/index.html, zelunvo/support/pt/index.html
 - Aguardar revisão independente e validação remota agrupada quando autorizada.
+
+## Localized support and keyboard focus follow-up
+
+- Portuguese, French and Spanish Zelunvo homepages now link directly to their localized support pages.
+- FAQ and support keyboard focus uses the theme foreground color. Chromium measured at least 10.74:1 in light mode and 13.06:1 in dark mode across the four locales.
+- Static HTML validation passed. Chromium confirmed all three footer destinations and their document languages.
