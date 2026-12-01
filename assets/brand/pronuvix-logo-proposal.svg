@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="200" viewBox="0 0 756 200" role="img" aria-labelledby="title description" xml:lang="pt-PT">
+  <title id="title">Proposta de logótipo Pronuvix</title>
+  <desc id="description">Um P geométrico e um traço ascendente acompanham o lettering Pronuvix. A folha mostra as versões clara, escura e monocromática, com amostras do símbolo a 16 px e da assinatura a 24 px.</desc>
+  <defs>
+    <g id="symbol">
+      <path fill="currentColor" fill-rule="evenodd" d="M3 29V3h14l7 7-7 7h-7v12H3zm7-19v4h5l2-2-2-2h-5z"/>
+      <path d="m15 29 13-13 4 4-9 9z"/>
+    </g>
+    <g id="lettering" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 23V7h5a4.5 4.5 0 0 1 0 9H2"/>
+      <path d="M16 23V12m0 4c0-3 2-4 5-4"/>
+      <path d="M25 17.5c0-3.4 2.2-5.5 5.3-5.5s5.2 2.1 5.2 5.5-2.1 5.5-5.2 5.5-5.3-2.1-5.3-5.5z"/>
+      <path d="M41 23V12m0 4.5c0-6 10-6 10 0V23"/>
+      <path d="M57 12v6.5c0 6 10 6 10 0V12m0 6v5"/>
+      <path d="m72 12 5 11 5-11"/>
+      <path d="M87 12v11m0-16v.2"/>
+      <path d="m92 12 10 11m0-11L92 23"/>
+    </g>
+    <g id="lockup">
+      <use href="#symbol"/>
+      <use href="#lettering" transform="translate(42 -2) scale(1.15)"/>
+    </g>
+  </defs>
+  <g font-family="system-ui, sans-serif">
+    <g transform="translate(8 8)" color="#14284a" fill="#007d73">
+      <rect width="236" height="184" rx="14" fill="#f6faff" stroke="#dbe5f1"/>
+      <text x="20" y="33" fill="currentColor" font-size="15" font-weight="700">Clara</text>
+      <use href="#lockup" x="20" y="57"/>
+      <use href="#symbol" transform="translate(20 120) scale(.5)"/>
+      <use href="#lockup" transform="translate(56 116) scale(.75)"/>
+      <text x="20" y="162" fill="currentColor" font-size="12">#14284A · #007D73 · #F6FAFF</text>
+    </g>
+    <g transform="translate(260 8)" color="#f6faff" fill="#69ddc5">
+      <rect width="236" height="184" rx="14" fill="#14284a"/>
+      <text x="20" y="33" fill="currentColor" font-size="15" font-weight="700">Escura</text>
+      <use href="#lockup" x="20" y="57"/>
+      <use href="#symbol" transform="translate(20 120) scale(.5)"/>
+      <use href="#lockup" transform="translate(56 116) scale(.75)"/>
+      <text x="20" y="162" fill="currentColor" font-size="12">#F6FAFF · #69DDC5 · #14284A</text>
+    </g>
+    <g transform="translate(512 8)" color="#172033" fill="currentColor">
+      <rect width="236" height="184" rx="14" fill="#fff" stroke="#dbe5f1"/>
+      <text x="20" y="33" font-size="15" font-weight="700">Monocromática</text>
+      <use href="#lockup" x="20" y="57"/>
+      <use href="#symbol" transform="translate(20 120) scale(.5)"/>
+      <use href="#lockup" transform="translate(56 116) scale(.75)"/>
+      <text x="20" y="162" font-size="12">#172033 · #FFFFFF</text>
+    </g>
+  </g>
+</svg>
