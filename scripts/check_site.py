@@ -38,6 +38,27 @@ for entry in sitemap.findall("s:url", ns):
             target /= "index.html"
         if url.scheme != "https" or url.netloc != "pronuvix.github.io" or not target.is_file():
             errors.append(f"sitemap.xml: invalid or missing target {value}")
+# Every localized sitemap entry must publish the same alternate set as its peers.
+alternate_sets = {}
+for entry in sitemap.findall("s:url", ns):
+    loc = entry.findtext("s:loc", default="", namespaces=ns)
+    links = entry.findall("x:link", ns)
+    alternates = {link.get("hreflang"): link.get("href") for link in links}
+    if loc in alternate_sets:
+        errors.append(f"sitemap.xml: duplicate location {loc}")
+    if len(alternates) != len(links):
+        errors.append(f"sitemap.xml: duplicate hreflang at {loc}")
+    alternate_sets[loc] = alternates
+for loc, alternates in alternate_sets.items():
+    if not alternates:
+        continue
+    if set(alternates) != {"en", "pt-PT", "fr", "es", "x-default"}:
+        errors.append(f"sitemap.xml: incomplete hreflang set at {loc}")
+    if loc not in alternates.values():
+        errors.append(f"sitemap.xml: missing self-reference at {loc}")
+    for target in alternates.values():
+        if alternate_sets.get(target) != alternates:
+            errors.append(f"sitemap.xml: non-reciprocal hreflang {loc} -> {target}")
 if errors:
     raise SystemExit("\n".join(errors))
 print("Local HTML links, assets and sitemap targets verified.")
