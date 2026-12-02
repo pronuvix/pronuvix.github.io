@@ -59,6 +59,20 @@ for loc, alternates in alternate_sets.items():
     for target in alternates.values():
         if alternate_sets.get(target) != alternates:
             errors.append(f"sitemap.xml: non-reciprocal hreflang {loc} -> {target}")
+# The plain-text discovery fallback must contain exactly the XML loc URLs.
+xml_urls = [entry.findtext("s:loc", default="", namespaces=ns)
+            for entry in sitemap.findall("s:url", ns)]
+txt_urls = (root / "sitemap.txt").read_text(encoding="utf-8").splitlines()
+if len(xml_urls) != len(set(xml_urls)) or len(txt_urls) != len(set(txt_urls)):
+    errors.append("Duplicate sitemap URLs")
+if set(txt_urls) != set(xml_urls):
+    errors.append("sitemap.txt and sitemap.xml contain different URLs")
+if any(not value or value != value.strip() for value in txt_urls):
+    errors.append("sitemap.txt contains blank or padded lines")
+robots_lines = (root / "robots.txt").read_text(encoding="utf-8").splitlines()
+for name in ("sitemap.xml", "sitemap.txt"):
+    if f"Sitemap: https://pronuvix.github.io/{name}" not in robots_lines:
+        errors.append(f"robots.txt: missing {name} declaration")
 if errors:
     raise SystemExit("\n".join(errors))
 print("Local HTML links, assets and sitemap targets verified.")
