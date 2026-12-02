@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="title description" xml:lang="en" color="#14284a" fill="#007d73">
+  <title id="title">Pronuvix Fold symbol</title>
+  <desc id="description">Two angular pieces form a folded ribbon in the shape of an X.</desc>
+  <g id="symbol">
+    <path fill="currentColor" d="M3 4h8l5 6 5-6h8L10 28H2l10-13z"/>
+    <path d="m20 23 5-6 5 11h-8z"/>
+  </g>
+</svg>

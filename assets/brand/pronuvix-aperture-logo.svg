@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="32" viewBox="0 0 150 32" role="img" aria-labelledby="title description" xml:lang="en" color="#14284a" fill="#007d73">
+  <title id="title">Pronuvix Aperture logo</title>
+  <desc id="description">A nearly circular ring opens to the right around a separate square. The symbol sits beside the Pronuvix wordmark.</desc>
+  <defs>
+    <g id="lettering" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 23V7h5.5a4.5 4.5 0 0 1 0 9H2"/>
+      <path d="M16.5 23V12m0 4c0-3 2-4 5-4"/>
+      <path d="M25 17.5c0-3.4 2.2-5.5 5.3-5.5s5.2 2.1 5.2 5.5-2.1 5.5-5.2 5.5-5.3-2.1-5.3-5.5z"/>
+      <path d="M41 23V12m0 4.5c0-6 10-6 10 0V23"/>
+      <path d="M57 12v6.5c0 6 10 6 10 0V12m0 6v5"/>
+      <path d="m72 12 5 11 5-11"/>
+      <path d="M87 12v11m0-16v.2"/>
+      <path d="m92 12 10 11m0-11L92 23"/>
+    </g>
+  </defs>
+  <g id="symbol">
+    <path fill="currentColor" d="M16 3a13 13 0 1 0 9.66 21.7l-4.46-4.02a7 7 0 1 1 0-9.36l4.46-4.02A13 13 0 0 0 16 3z"/>
+    <path d="M23 13h6v6h-6z"/>
+  </g>
+  <use href="#lettering" transform="translate(42 1)"/>
+</svg>

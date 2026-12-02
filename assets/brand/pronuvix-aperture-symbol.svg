@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="title description" xml:lang="en" color="#14284a" fill="#007d73">
+  <title id="title">Pronuvix Aperture symbol</title>
+  <desc id="description">A nearly circular ring opens to the right around a separate square.</desc>
+  <g id="symbol">
+    <path fill="currentColor" d="M16 3a13 13 0 1 0 9.66 21.7l-4.46-4.02a7 7 0 1 1 0-9.36l4.46-4.02A13 13 0 0 0 16 3z"/>
+    <path d="M23 13h6v6h-6z"/>
+  </g>
+</svg>

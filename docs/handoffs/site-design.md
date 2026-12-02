@@ -125,3 +125,15 @@
 - Add corporate homepage title, description and canonical URL. Preserve existing links and product claims; do not adopt the proposed logo.
 - Extend the existing Playwright runner with 12 Pronuvix configurations (320/768/1440 px, light/dark, normal/forced colors), real screenshots, overflow, primary action size and destination, keyboard order and focus outline. Existing Zelunvo checks unchanged.
 - Static code review only; remote CI and visual acceptance pending. Screenshots are CI artifacts, not evidence until the run completes.
+
+
+## Local batch site-design — 2026-12-02T02:27:35+00:00
+
+- Source revision: `748b071804855b63977b74e413cc9dd8ee507165`
+- Integration base: `748b071804855b63977b74e413cc9dd8ee507165`
+- Coordination revision: `9ed47813a6aaf685b43bfdda5a7b7abed8f00a0d`
+- Queued task: `pronuvix-brand-options-v1`
+- SHA-256 of functional diff: `95da266d5d67ad34d59cc85727768dfae3d46cd994c9b1ceec993c49860d755e`
+- Local checks: `{"git-diff": 0, "site-browser": 0, "site-static": 0}`
+- Changed files: assets/brand/pronuvix-aperture-logo.svg, assets/brand/pronuvix-aperture-symbol.svg, assets/brand/pronuvix-ascender-logo.svg, assets/brand/pronuvix-ascender-symbol.svg, assets/brand/pronuvix-fold-logo.svg, assets/brand/pronuvix-fold-symbol.svg, assets/brand/pronuvix-logo-comparison.svg, assets/brand/pronuvix-logo-review.md
+- Await independent review and grouped remote validation when authorized.
