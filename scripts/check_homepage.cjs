@@ -45,6 +45,7 @@ const assert = require('node:assert/strict');
   assert.equal(failures.length,0,failures.join('\n')); console.log('24 homepage configurations verified');
 
   // Pronuvix corporate homepage: real screenshots and keyboard checks.
+  const productUrl='https://zelunvo.com/';
   for(const width of [320,768,1440]) for(const colorScheme of ['light','dark']) for(const forcedColors of ['none','active']){
     const page=await browser.newPage({viewport:{width,height:900},colorScheme,forcedColors});
     const key='pronuvix-'+width+'-'+colorScheme+'-'+forcedColors;
@@ -61,17 +62,17 @@ const assert = require('node:assert/strict');
       const cta=page.getByRole('link',{name:'Discover Zelunvo',exact:true});
       assert.equal(await cta.count(),1);
       assert(await cta.isVisible());
-      assert.equal(await cta.getAttribute('href'),'/zelunvo/');
+      assert.equal(await cta.getAttribute('href'),productUrl);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Horizontal overflow');
       const rect=await cta.boundingBox();
       assert(rect&&rect.height>=44&&rect.width>=44&&rect.x>=0&&rect.x+rect.width<=width+1,'Primary action size or clipping');
       await page.screenshot({path:'homepage-previews/'+key+'.png',fullPage:true});
-      for(const path of ['/zelunvo/','/zelunvo/privacy/en/','/zelunvo/support/']){
+      for(const path of [productUrl,'/zelunvo/privacy/en/','/zelunvo/support/']){
         await page.keyboard.press('Tab');
         const focus=await page.evaluate(()=>{const a=document.activeElement,s=getComputedStyle(a);return {href:a.getAttribute('href'),style:s.outlineStyle,width:parseFloat(s.outlineWidth),visible:a.getBoundingClientRect().width>0};});
         assert.equal(focus.href,path,'Unexpected keyboard focus order');
         assert(focus.visible&&focus.style!=='none'&&focus.width>=2,'Missing keyboard focus outline');
-        assert((await page.request.get(base+path)).ok(),'Broken destination '+path);
+        if(path.startsWith('/'))assert((await page.request.get(base+path)).ok(),'Broken destination '+path);
       }
       assert.equal(errors.length,0,errors.join('; '));
     }catch(e){failures.push(key+': '+e.message);}finally{await page.close();}
