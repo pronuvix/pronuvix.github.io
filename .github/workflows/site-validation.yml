@@ -16,6 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_site.py
+      - name: Validate localized SEO descriptions
+        run: python3 zelunvo/learn/_tests/check_localized_descriptions.py
   browser:
     runs-on: ubuntu-24.04
     steps:

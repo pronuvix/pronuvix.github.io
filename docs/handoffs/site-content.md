@@ -28,3 +28,15 @@
 - Portuguese, French and Spanish Zelunvo homepages now link directly to their localized support pages.
 - FAQ and support keyboard focus uses the theme foreground color. Chromium measured at least 10.74:1 in light mode and 13.06:1 in dark mode across the four locales.
 - Static HTML validation passed. Chromium confirmed all three footer destinations and their document languages.
+
+
+## Local batch site-content — 2026-12-02T09:43:28+00:00
+
+- Source revision: `95a8acb6ba0fdc2b8e8e1166b79510ad49406c9d`
+- Integration base: `95a8acb6ba0fdc2b8e8e1166b79510ad49406c9d`
+- Coordination revision: `57416fec8a4af6c6e32c2b5ff5abbbc5bdbe8e67`
+- Queued task: `seo-post-publication-audit-v2`
+- SHA-256 of functional diff: `7a1f4fb7a6e2e6a97f8ca844a5f016c64fda196d6330090075a40c9b603582e4`
+- Local checks: `{"git-diff": 0, "site-browser": 0, "site-static": 0}`
+- Changed files: zelunvo/learn/_tests/check_localized_descriptions.py, zelunvo/learn/en/index.html, zelunvo/learn/es/index.html, zelunvo/learn/fr/index.html, zelunvo/learn/pt/index.html
+- Await independent review and grouped remote validation when authorized.
